@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 
-const API = "https://codearena-0sir.onrender.com";
+const API = "https://codearena-yprl.onrender.com";
 
 const problems = [
   {
