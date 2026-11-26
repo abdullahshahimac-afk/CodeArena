@@ -81,7 +81,7 @@ async function askAI(prompt, system = "You are CodeArena AI, a helpful programmi
   }
 
   const response = await groq.chat.completions.create({
-    model: "llama-3.1-8b-instant",
+    model: "llama-3.3-70b-versatile",
     messages: [
       { role: "system", content: system },
       { role: "user", content: prompt }
