@@ -1121,8 +1121,9 @@ function App() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          question: prompt,
-        }),
+        prompt: prompt,
+        type: "question",
+}),
       });
 
       const data = await response.json();
